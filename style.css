@@ -1,0 +1,163 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: #f3f4f6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    background: white;
+    padding: 32px;
+    border-radius: 16px;
+    width: 100%;
+    max-width: 800px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.header {
+    margin-bottom: 30px;
+}
+
+.header h2 {
+    font-size: 20px;
+    color: #111827;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.header p {
+    color: #6b7280;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.options-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-bottom: 32px;
+}
+
+.option-card {
+    position: relative;
+    border: 2px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 24px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    background: white;
+    min-height: 140px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.option-card:hover {
+    border-color: #cbd5e1;
+}
+
+.icon-wrapper {
+    font-size: 28px;
+    color: #4b5563;
+    margin-bottom: 12px;
+    transition: color 0.2s;
+}
+
+.card-label {
+    font-size: 16px;
+    font-weight: 500;
+    color: #374151;
+}
+
+.check-circle {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    border: 2px solid #e5e7eb;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s;
+    background: white;
+}
+
+.check-circle i {
+    display: none;
+    color: white;
+    font-size: 12px;
+}
+
+.option-card.selected {
+    border-color: #6366f1;
+    background-color: #f5f3ff;
+}
+
+.option-card.selected .check-circle {
+    background-color: #6366f1;
+    border-color: #6366f1;
+}
+
+.option-card.selected .check-circle i {
+    display: block;
+}
+
+.option-card.selected .icon-wrapper {
+    color: #6366f1;
+}
+
+.actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+}
+
+.btn {
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: 500;
+    font-size: 14px;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+.btn-cancel {
+    background: white;
+    border: 1px solid #e5e7eb;
+    color: #374151;
+}
+
+.btn-cancel:hover {
+    background-color: #f9fafb;
+}
+
+.btn-continue {
+    background-color: #4f46e5;
+    color: white;
+    border: none;
+}
+
+.btn-continue:hover {
+    background-color: #4338ca;
+}
+
+@media (max-width: 640px) {
+    .options-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .container {
+        padding: 20px;
+    }
+}

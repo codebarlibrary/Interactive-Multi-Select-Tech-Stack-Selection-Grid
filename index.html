@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Stack Selector | Codebar Library</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="header">
+            <h2>Select your tech stack</h2>
+            <p>Choose the programming languages and frameworks you want to include in your project setup. You can select
+                multiple options.</p>
+        </div>
+
+        <div class="options-grid">
+            <div class="option-card selected" onclick="toggleSelection(this)">
+                <div class="check-circle"><i class="fa-solid fa-check"></i></div>
+                <div class="icon-wrapper"><i class="fa-brands fa-html5"></i></div>
+                <div class="card-label">HTML5</div>
+            </div>
+
+            <div class="option-card" onclick="toggleSelection(this)">
+                <div class="check-circle"><i class="fa-solid fa-check"></i></div>
+                <div class="icon-wrapper"><i class="fa-brands fa-css3-alt"></i></div>
+                <div class="card-label">CSS3</div>
+            </div>
+
+            <div class="option-card" onclick="toggleSelection(this)">
+                <div class="check-circle"><i class="fa-solid fa-check"></i></div>
+                <div class="icon-wrapper"><i class="fa-brands fa-js"></i></div>
+                <div class="card-label">JavaScript</div>
+            </div>
+
+            <div class="option-card selected" onclick="toggleSelection(this)">
+                <div class="check-circle"><i class="fa-solid fa-check"></i></div>
+                <div class="icon-wrapper"><i class="fa-brands fa-react"></i></div>
+                <div class="card-label">React JS</div>
+            </div>
+
+            <div class="option-card" onclick="toggleSelection(this)">
+                <div class="check-circle"><i class="fa-solid fa-check"></i></div>
+                <div class="icon-wrapper"><i class="fa-brands fa-laravel"></i></div>
+                <div class="card-label">Laravel</div>
+            </div>
+
+            <div class="option-card" onclick="toggleSelection(this)">
+                <div class="check-circle"><i class="fa-solid fa-check"></i></div>
+                <div class="icon-wrapper"><i class="fa-brands fa-php"></i></div>
+                <div class="card-label">PHP</div>
+            </div>
+        </div>
+
+        <div class="actions">
+            <button class="btn btn-cancel">Cancel</button>
+            <button class="btn btn-continue">Continue</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
